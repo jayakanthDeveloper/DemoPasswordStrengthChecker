@@ -11,6 +11,7 @@ class User:
         self.add_user()
         self.validate()
         print("Account created successfully...")
+        print("Welcome..")
         
     def add_user(self):
         if self.u_userName in User.user_name:
